@@ -1,0 +1,20 @@
+Guided Hunt 1.0.0 - ReShade add-on for theHunter: Call of the Wild
+=================================================================
+
+1. Install ReShade 6.x (with add-on support) for theHunterCotW_F.exe if you
+   have not already.
+2. Copy cotw_guidedhunt.addon64 into the folder that contains theHunterCotW_F.exe
+   (e.g. ...\steamapps\common\theHunterCotW\)
+3. Start the game and open the ReShade overlay (default key: Home).
+4. Open the "Guided Hunt" tab (under Add-ons) to enable / adjust the five
+   modules: rangefinder, shot prediction, animal silhouette, hit readback and
+   scope zoom indicator.
+
+Default key: F10 = latch range for the shot prediction.
+Other module keys can be bound in the tab (keyboard or controller).
+
+Settings: GuidedHunt.ini  (created next to the game executable)
+Log:      GuidedHunt.log  (same folder)
+
+Tested game build: theHunterCotW_F.exe, 10 December 2026 (PE stamp 0x6B1A863A).
+After a game update the add-on pauses itself until an updated release is out.
