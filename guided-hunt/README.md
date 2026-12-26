@@ -72,6 +72,6 @@ Guided Hunt is the **optional file** of **Project armory**.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). Not affiliated with or endorsed by Avalanche
+See [LICENSE](LICENSE) in the main page. Not affiliated with or endorsed by Avalanche
 Studios / Expansive Worlds; theHunter: Call of the Wild is their property. Use
 in single-player at your own risk.
